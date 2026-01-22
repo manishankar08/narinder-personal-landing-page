@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
+import narinderCandid from "@/assets/narinder-candid.jpg";
 
 const Hero = () => {
   return (
@@ -38,25 +39,39 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Hero Image/Illustration Area */}
+        {/* Hero Image - Candid Profile */}
         <div className="mt-16 md:mt-24 relative animate-fade-up animation-delay-400">
-          <div className="card-elevated p-6 md:p-8 mx-auto max-w-5xl">
-            <div className="bg-gradient-to-br from-accent to-secondary rounded-xl aspect-[16/9] flex items-center justify-center">
-              <div className="text-center p-8">
-                <div className="inline-flex items-center gap-3 mb-4">
-                  <div className="w-3 h-3 rounded-full bg-success animate-pulse" />
-                  <span className="text-sm font-medium text-muted-foreground">Available for new projects</span>
+          <div className="relative rounded-2xl md:rounded-3xl overflow-hidden">
+            {/* Candid Image */}
+            <div className="aspect-[21/9]">
+              <img
+                src={narinderCandid}
+                alt="Narinder working at his desk"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            
+            {/* Overlay Content */}
+            <div className="absolute inset-0 bg-gradient-to-r from-foreground/80 via-foreground/40 to-transparent flex items-center">
+              <div className="p-8 md:p-12 lg:p-16 max-w-lg">
+                <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-background/10 backdrop-blur-sm border border-background/20 mb-6">
+                  <div className="w-2.5 h-2.5 rounded-full bg-success animate-pulse" />
+                  <span className="text-sm font-medium text-background">Available for new projects</span>
                 </div>
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-8">
+                
+                <div className="flex flex-wrap gap-3">
                   {[
                     { icon: "⚛️", label: "React" },
                     { icon: "🔷", label: "TypeScript" },
                     { icon: "📦", label: "WordPress" },
                     { icon: "🚀", label: "Node.js" },
                   ].map((tech) => (
-                    <div key={tech.label} className="flex flex-col items-center gap-2">
-                      <span className="text-3xl">{tech.icon}</span>
-                      <span className="text-sm font-medium text-muted-foreground">{tech.label}</span>
+                    <div 
+                      key={tech.label} 
+                      className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-background/10 backdrop-blur-sm border border-background/20"
+                    >
+                      <span className="text-base">{tech.icon}</span>
+                      <span className="text-sm font-medium text-background">{tech.label}</span>
                     </div>
                   ))}
                 </div>
