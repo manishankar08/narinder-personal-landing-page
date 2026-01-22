@@ -17,7 +17,7 @@ const Hero = () => {
           </div>
 
           {/* Main Headline */}
-          <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl xl:text-7xl leading-[1.1] tracking-tight mb-6 animate-fade-up animation-delay-100">
+          <h1 className="font-heading text-3xl md:text-4xl lg:text-5xl xl:text-6xl leading-[1.1] tracking-tight mb-6 animate-fade-up animation-delay-100">
             Top-Rated Full Stack & WordPress Expert for{" "}
             <span className="italic">Complex Web Solutions</span>
           </h1>
