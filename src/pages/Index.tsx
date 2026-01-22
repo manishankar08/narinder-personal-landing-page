@@ -1,6 +1,5 @@
 import Header from "@/components/landing/Header";
 import Hero from "@/components/landing/Hero";
-import TrustBar from "@/components/landing/TrustBar";
 import About from "@/components/landing/About";
 import Services from "@/components/landing/Services";
 import CaseStudies from "@/components/landing/CaseStudies";
@@ -16,7 +15,6 @@ const Index = () => {
       <Header />
       <main>
         <Hero />
-        <TrustBar />
         <About />
         <Services />
         <CaseStudies />
