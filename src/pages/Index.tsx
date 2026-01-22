@@ -7,7 +7,7 @@ import CaseStudies from "@/components/landing/CaseStudies";
 import FullImageSection from "@/components/landing/FullImageSection";
 import Testimonials from "@/components/landing/Testimonials";
 import Community from "@/components/landing/Community";
-import CTA from "@/components/landing/CTA";
+
 import Footer from "@/components/landing/Footer";
 
 const Index = () => {
@@ -23,7 +23,6 @@ const Index = () => {
         <FullImageSection />
         <Testimonials />
         <Community />
-        <CTA />
       </main>
       <Footer />
     </div>
