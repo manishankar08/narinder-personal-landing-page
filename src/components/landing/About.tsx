@@ -1,20 +1,28 @@
 import { Button } from "@/components/ui/button";
 import { ArrowUpRight, Code2, Sparkles, Zap, CheckCircle } from "lucide-react";
-const highlights = ["9+ years building production applications", "100% job success on Upwork", "Enterprise clients across 15+ countries", "Active WordPress core contributor"];
+
+const highlights = [
+  "9+ years building production applications",
+  "100% job success on Upwork",
+  "Enterprise clients across 15+ countries",
+  "Active WordPress core contributor",
+];
+
 const About = () => {
-  return <section id="about" className="py-20 md:py-32 overflow-hidden bg-muted">
+  return (
+    <section id="about" className="py-20 md:py-32 overflow-hidden">
       <div className="container-section">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left Content - 7 cols */}
           <div className="lg:col-span-7 space-y-8">
-            <div className="badge-pill inline-flex bg-success-foreground">About Me</div>
+            <div className="badge-pill inline-flex">About Me</div>
             
             <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl xl:text-6xl leading-[1.1]">
               I Turn Complex Problems Into{" "}
               <span className="relative">
                 <span className="italic">Elegant</span>
                 <svg className="absolute -bottom-2 left-0 w-full" viewBox="0 0 200 12" fill="none">
-                  <path d="M2 10C50 4 150 4 198 10" stroke="hsl(var(--primary))" strokeWidth="3" strokeLinecap="round" />
+                  <path d="M2 10C50 4 150 4 198 10" stroke="hsl(var(--primary))" strokeWidth="3" strokeLinecap="round"/>
                 </svg>
               </span>{" "}
               Solutions
@@ -26,10 +34,12 @@ const About = () => {
 
             {/* Highlights */}
             <div className="grid sm:grid-cols-2 gap-4 pt-4">
-              {highlights.map(item => <div key={item} className="flex items-center gap-3">
+              {highlights.map((item) => (
+                <div key={item} className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-success flex-shrink-0" />
                   <span className="text-foreground/80">{item}</span>
-                </div>)}
+                </div>
+              ))}
             </div>
 
             <div className="flex flex-wrap gap-4 pt-4">
@@ -69,6 +79,8 @@ const About = () => {
           </div>
         </div>
       </div>
-    </section>;
+    </section>
+  );
 };
+
 export default About;
