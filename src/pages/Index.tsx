@@ -4,10 +4,8 @@ import TrustBar from "@/components/landing/TrustBar";
 import About from "@/components/landing/About";
 import Services from "@/components/landing/Services";
 import CaseStudies from "@/components/landing/CaseStudies";
-import FullImageSection from "@/components/landing/FullImageSection";
 import Testimonials from "@/components/landing/Testimonials";
 import Community from "@/components/landing/Community";
-
 import Footer from "@/components/landing/Footer";
 
 const Index = () => {
@@ -20,7 +18,6 @@ const Index = () => {
         <About />
         <Services />
         <CaseStudies />
-        <FullImageSection />
         <Testimonials />
         <Community />
       </main>
