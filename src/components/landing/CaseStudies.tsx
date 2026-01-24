@@ -7,7 +7,7 @@ const caseStudies = [
     id: 1,
     category: "E-Commerce Platform Rebuild",
     title: "High quality, scalable, and blazing-fast e-commerce experiences",
-    description: "Complete WooCommerce migration with custom payment integrations, resulting in 47% conversion increase and 3x performance improvement.",
+    description: "Complete WooCommerce migration with custom payment integrations, resulting in 47% conversion increase and 3x performance.",
     image: caseStudyEcommercePerson,
     gradient: "from-purple-500/60 via-pink-500/40 to-orange-400/50",
   },
@@ -23,7 +23,7 @@ const caseStudies = [
 
 const CaseStudies = () => {
   return (
-    <section id="case-studies" className="py-20 md:py-32 bg-background">
+    <section id="case-studies" className="py-20 md:py-32 bg-background border-y border-border/50">
       <div className="container-section">
         {/* Case Studies Grid */}
         <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
@@ -42,14 +42,14 @@ const CaseStudies = () => {
                 />
                 {/* Subtle bottom gradient for text readability */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent" />
-                
+
                 {/* Content inside card */}
                 <div className="absolute inset-0 p-6 md:p-8 flex flex-col justify-between">
                   {/* Category Label */}
                   <p className="text-xs font-medium text-white/90 uppercase tracking-wider">
                     {study.category}
                   </p>
-                  
+
                   {/* Title at bottom */}
                   <h3 className="font-heading text-xl md:text-2xl lg:text-3xl leading-tight text-white">
                     {study.title}
@@ -59,12 +59,12 @@ const CaseStudies = () => {
 
               {/* Description below card */}
               <div className="space-y-4 text-center">
-                <p className="text-muted-foreground leading-relaxed text-sm md:text-base">
+                <p className="text-muted-foreground leading-relaxed text-sm md:text-base px-6">
                   {study.description}
                 </p>
-                <Button 
-                  variant="outline" 
-                  className="rounded-full"
+                <Button
+                  variant="outline"
+                  className="block w-full gap-2 rounded-full px-8 h-12 text-base"
                 >
                   View More
                 </Button>

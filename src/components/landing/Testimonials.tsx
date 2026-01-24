@@ -27,7 +27,7 @@ const Testimonials = () => {
       <div className="container-section">
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
-          <div className="badge-pill inline-flex mb-6">Testimonials</div>
+          <div className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 bg-accent text-foreground text-sm font-medium rounded-full animate-fade-up">Testimonials</div>
           <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl leading-tight">
             What Clients Say<br />
             <span className="italic">About My Work</span>
@@ -39,20 +39,21 @@ const Testimonials = () => {
           {testimonials.map((testimonial, index) => (
             <div
               key={index}
-              className="card-elevated p-8 flex flex-col hover:scale-[1.02] transition-transform"
+              className="card-elevated p-8 flex flex-col justify-between aspect-[3/4] hover:scale-[1.02] transition-transform"
             >
-              <Quote className="w-10 h-10 text-muted-foreground/30 mb-6" />
-              
-              <blockquote className="text-lg leading-relaxed mb-8 flex-grow">
-                "{testimonial.quote}"
-              </blockquote>
+              <div>
+                <Quote className="w-10 h-10 text-muted-foreground/30 mb-8" />
+                <blockquote className="text-xl leading-relaxed text-foreground/90 italic">
+                  "{testimonial.quote}"
+                </blockquote>
+              </div>
 
-              <div className="flex items-center gap-4 pt-6 border-t border-border">
-                <div className="w-12 h-12 rounded-full bg-secondary flex items-center justify-center text-2xl">
+              <div className="flex items-center gap-4 pt-8 border-t border-border mt-auto">
+                <div className="w-14 h-14 rounded-full bg-secondary flex items-center justify-center text-3xl shadow-sm">
                   {testimonial.avatar}
                 </div>
                 <div>
-                  <div className="font-medium">{testimonial.author}</div>
+                  <div className="font-heading text-lg font-medium">{testimonial.author}</div>
                   <div className="text-sm text-muted-foreground">{testimonial.role}</div>
                 </div>
               </div>

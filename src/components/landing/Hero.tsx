@@ -1,17 +1,17 @@
 import { Button } from "@/components/ui/button";
 import { ArrowUpRight, CheckCircle2 } from "lucide-react";
-import narinderCandid from "@/assets/narinder-candid.jpg";
+import narinderCandid from "@/assets/narinder-profile.png";
 
 const Hero = () => {
   return (
     <section className="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden">
       {/* Subtle background pattern */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,hsl(var(--primary)/0.15),transparent_60%)]" />
-      
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,_var(--tw-gradient-stops))] from-[#B993D6]/20 via-transparent to-transparent" />
+
       <div className="container-section relative">
         <div className="max-w-4xl mx-auto text-center">
           {/* Badge */}
-          <div className="inline-flex items-center gap-2 badge-pill mb-6 animate-fade-up">
+          <div className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 bg-accent text-foreground text-sm font-medium rounded-full animate-fade-up">
             <CheckCircle2 className="w-3.5 h-3.5 text-success" />
             <span>Top-Rated on Upwork • 100% Job Success</span>
           </div>
@@ -43,40 +43,14 @@ const Hero = () => {
         <div className="mt-16 md:mt-24 relative animate-fade-up animation-delay-400">
           <div className="relative rounded-2xl md:rounded-3xl overflow-hidden">
             {/* Candid Image */}
-            <div className="aspect-[21/9]">
+            <div className="aspect-[16/9]">
               <img
                 src={narinderCandid}
                 alt="Narinder working at his desk"
                 className="w-full h-full object-cover"
               />
             </div>
-            
-            {/* Overlay Content */}
-            <div className="absolute inset-0 bg-gradient-to-r from-foreground/80 via-foreground/40 to-transparent flex items-center">
-              <div className="p-8 md:p-12 lg:p-16 max-w-lg">
-                <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-background/10 backdrop-blur-sm border border-background/20 mb-6">
-                  <div className="w-2.5 h-2.5 rounded-full bg-success animate-pulse" />
-                  <span className="text-sm font-medium text-background">Available for new projects</span>
-                </div>
-                
-                <div className="flex flex-wrap gap-3">
-                  {[
-                    { icon: "⚛️", label: "React" },
-                    { icon: "🔷", label: "TypeScript" },
-                    { icon: "📦", label: "WordPress" },
-                    { icon: "🚀", label: "Node.js" },
-                  ].map((tech) => (
-                    <div 
-                      key={tech.label} 
-                      className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-background/10 backdrop-blur-sm border border-background/20"
-                    >
-                      <span className="text-base">{tech.icon}</span>
-                      <span className="text-sm font-medium text-background">{tech.label}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
+
           </div>
         </div>
       </div>
