@@ -33,16 +33,15 @@ const CaseStudies = () => {
               className="group animate-fade-up"
               style={{ animationDelay: `${index * 100}ms` }}
             >
-              {/* Portrait Card with Gradient Overlay */}
+              {/* Portrait Card */}
               <div className="relative aspect-[3/4] rounded-3xl overflow-hidden mb-6">
                 <img
                   src={study.image}
                   alt={study.title}
                   className="w-full h-full object-cover"
                 />
-                {/* Gradient Overlay */}
-                <div className={`absolute inset-0 bg-gradient-to-br ${study.gradient} mix-blend-multiply`} />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+                {/* Subtle bottom gradient for text readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/10 to-transparent" />
                 
                 {/* Content inside card */}
                 <div className="absolute inset-0 p-6 md:p-8 flex flex-col justify-between">

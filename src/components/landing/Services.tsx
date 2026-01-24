@@ -6,18 +6,21 @@ const services = [
     title: "Custom WordPress Development",
     description: "From Gutenberg and Elementor to complex WooCommerce setups and ACF migrations. Full customization for your unique needs.",
     tags: ["WordPress", "WooCommerce", "Elementor", "ACF"],
+    gradient: "from-purple-400/80 via-violet-500/70 to-purple-600/80",
   },
   {
     number: "02",
     title: "Full-Stack Engineering",
     description: "Expertise in PHP, Laravel, React, Next.js, and Node.js for scalable web applications that grow with your business.",
     tags: ["React", "Node.js", "PHP", "Laravel"],
+    gradient: "from-cyan-400/80 via-teal-500/70 to-emerald-500/80",
   },
   {
     number: "03",
     title: "API & System Integration",
     description: "Specialising in REST APIs, payment gateways, and custom plugin development. Connect any system seamlessly.",
     tags: ["REST API", "Stripe", "PayPal", "Webhooks"],
+    gradient: "from-orange-400/80 via-amber-500/70 to-yellow-500/80",
   },
 ];
 
@@ -46,7 +49,7 @@ const Services = () => {
           {services.map((service, index) => (
             <div
               key={service.number}
-              className="group p-8 rounded-2xl bg-primary-foreground/5 border border-primary-foreground/10 hover:bg-primary-foreground/10 transition-all duration-300 cursor-pointer"
+              className={`group p-8 rounded-2xl bg-gradient-to-br ${service.gradient} border border-white/20 hover:scale-[1.02] transition-all duration-300 cursor-pointer shadow-lg`}
             >
               <div className="flex items-start justify-between mb-6">
                 <span className="text-sm font-medium text-primary-foreground/50">
