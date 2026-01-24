@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
-import caseStudyEcommerce from "@/assets/case-study-ecommerce.jpg";
-import caseStudySaas from "@/assets/case-study-saas.jpg";
+import caseStudyEcommercePerson from "@/assets/case-study-ecommerce-person.jpg";
+import caseStudySaasPerson from "@/assets/case-study-saas-person.jpg";
 
 const caseStudies = [
   {
@@ -8,14 +8,14 @@ const caseStudies = [
     category: "E-Commerce Platform Rebuild",
     title: "High quality, scalable, and blazing-fast e-commerce experiences are now achievable",
     description: "Complete WooCommerce migration with custom payment integrations, resulting in 47% conversion increase and 3x performance improvement for online retailers.",
-    image: caseStudyEcommerce,
+    image: caseStudyEcommercePerson,
   },
   {
     id: 2,
     category: "SaaS Analytics Dashboard",
     title: "More than 10K daily users served with real-time insights and analytics",
     description: "Built a real-time analytics platform with React and Node.js, achieving 99.9% uptime. Get the insights you need to make data-driven decisions.",
-    image: caseStudySaas,
+    image: caseStudySaasPerson,
   },
 ];
 
@@ -28,7 +28,7 @@ const CaseStudies = () => {
           {caseStudies.map((study, index) => (
             <article
               key={study.id}
-              className="group animate-fade-up"
+              className="group animate-fade-up flex flex-col items-center text-center"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               {/* Category Label */}
@@ -37,7 +37,7 @@ const CaseStudies = () => {
               </p>
 
               {/* Circular Image */}
-              <div className="w-32 h-32 md:w-40 md:h-40 rounded-full overflow-hidden mb-8">
+              <div className="w-40 h-40 md:w-52 md:h-52 lg:w-60 lg:h-60 rounded-full overflow-hidden mb-8">
                 <img
                   src={study.image}
                   alt={study.title}
