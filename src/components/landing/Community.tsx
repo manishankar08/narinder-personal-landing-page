@@ -2,7 +2,7 @@ import { ArrowUpRight, Heart } from "lucide-react";
 
 const Community = () => {
   return (
-    <section className="py-20 md:py-32 bg-card/50 border-y border-border/50">
+    <section className="py-20 md:py-32 bg-background border-y border-border/50">
       <div className="container-section">
         <div className="card-elevated p-8 md:p-12 lg:p-16 text-center max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 badge-pill mb-6">

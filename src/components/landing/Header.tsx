@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowUpRight } from "lucide-react";
+import { ThemeToggle } from "@/components/ThemeToggle";
 
 const Header = () => {
   return (
@@ -29,11 +30,14 @@ const Header = () => {
             </a>
           </nav>
 
-          {/* CTA Button */}
-          <Button className="group gap-2 rounded-full px-5">
-            Hire Me
-            <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </Button>
+          {/* CTA Button & Theme Toggle */}
+          <div className="flex items-center gap-4">
+            <ThemeToggle />
+            <Button className="group gap-2 rounded-full px-5">
+              Hire Me
+              <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </Button>
+          </div>
         </div>
       </div>
     </header>

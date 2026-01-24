@@ -10,7 +10,7 @@ const highlights = [
 
 const About = () => {
   return (
-    <section id="about" className="py-20 md:py-32 overflow-hidden bg-muted">
+    <section id="about" className="py-20 md:py-32 overflow-hidden bg-background">
       <div className="container-section">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
           {/* Left Content - 7 cols */}

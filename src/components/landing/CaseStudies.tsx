@@ -23,7 +23,7 @@ const caseStudies = [
 
 const CaseStudies = () => {
   return (
-    <section id="case-studies" className="py-20 md:py-32 bg-muted">
+    <section id="case-studies" className="py-20 md:py-32 bg-background">
       <div className="container-section">
         {/* Case Studies Grid */}
         <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
