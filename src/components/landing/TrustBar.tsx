@@ -40,11 +40,11 @@ const TrustBar = () => {
             {stats.items.map((stat, index) => (
               <div
                 key={index}
-                className="card-elevated p-8 flex flex-col justify-between aspect-[3/4] animate-fade-up group hover:scale-[1.02] transition-transform"
+                className="flex flex-col justify-between aspect-[3/4] animate-fade-up group hover:scale-[1.02] transition-transform"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 {/* Stat Content */}
-                <div className="border-l-2 border-primary/20 pl-6">
+                <div className="border-l-2 border-dashed border-primary/10 group-hover:border-primary/20 pl-6 pb-32">
                   <div className="flex items-start">
                     <span className="font-heading text-5xl md:text-6xl text-foreground">
                       {stat.value}
