@@ -58,10 +58,8 @@ const TrustBar = () => {
                 <div className="relative aspect-square w-full max-w-[140px]">
                   <div className="absolute inset-0 rounded-[2.5rem] border-2 border-dashed border-primary/10 group-hover:border-primary/20 transition-colors" />
                   <div
-                    className="absolute inset-4 rounded-[2rem] opacity-60"
-                    style={{
-                      background: `radial-gradient(circle at 50% 50%, hsl(var(--primary) / 0.5) 0%, transparent 70%)`,
-                    }}
+                    className="absolute inset-4 rounded-[2rem] opacity-60 bg-[radial-gradient(circle_at_50%_50%,_var(--tw-gradient-stops))] from-[#8ECAE6]/70 via-[#8ECAE6]/10 to-transparent"
+
                   >
                     <div
                       className="absolute inset-0 rounded-[2rem]"

@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
-import caseStudyEcommercePerson from "@/assets/case-study-ecommerce-person.jpg";
-import caseStudySaasPerson from "@/assets/case-study-saas-person.jpg";
+import caseStudyEcommercePerson from "@/assets/cs-ecommerce.jpg";
+import caseStudySaasPerson from "@/assets/cs-analytics.jpg";
 
 const caseStudies = [
   {
