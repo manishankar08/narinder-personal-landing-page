@@ -1,3 +1,5 @@
+import content from "@/assets/content.json";
+
 const stats = [
   {
     value: "100",
@@ -17,30 +19,32 @@ const stats = [
 ];
 
 const TrustBar = () => {
+  const { stats } = content;
+
   return (
-    <section className="py-16 md:py-24">
+    <section id="trust-bar" className="py-16 md:py-24">
       <div className="container-section">
         <div className="grid lg:grid-cols-[1fr,2fr] gap-12 lg:gap-16 items-start">
           {/* Left Side - Headline */}
           <div className="space-y-4">
-            <span className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 bg-accent text-foreground text-sm font-medium rounded-full animate-fade-up">
-              Proven Track Record
+            <span className="inline-block px-4 py-1.5 bg-accent text-foreground text-sm font-medium rounded-full">
+              {stats.badge}
             </span>
             <h2 className="font-heading text-2xl md:text-3xl lg:text-4xl text-foreground leading-tight">
-              Delivering Excellence with Every Project
+              {stats.headline}
             </h2>
           </div>
 
           {/* Right Side - Stats */}
           <div className="grid sm:grid-cols-3 gap-8">
-            {stats.map((stat, index) => (
+            {stats.items.map((stat, index) => (
               <div
                 key={index}
-                className="flex flex-col justify-between aspect-[3/4] animate-fade-up group hover:scale-[1.02] transition-transform"
+                className="card-elevated p-8 flex flex-col justify-between aspect-[3/4] animate-fade-up group hover:scale-[1.02] transition-transform"
                 style={{ animationDelay: `${index * 100}ms` }}
               >
                 {/* Stat Content */}
-                <div className="border-l-2 border-dashed border-primary/10 pl-6 pb-32">
+                <div className="border-l-2 border-primary/20 pl-6">
                   <div className="flex items-start">
                     <span className="font-heading text-5xl md:text-6xl text-foreground">
                       {stat.value}

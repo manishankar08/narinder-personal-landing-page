@@ -1,27 +1,12 @@
 import { Button } from "@/components/ui/button";
 import caseStudyEcommercePerson from "@/assets/cs-ecommerce.jpg";
 import caseStudySaasPerson from "@/assets/cs-analytics.jpg";
-
-const caseStudies = [
-  {
-    id: 1,
-    category: "E-Commerce Platform Rebuild",
-    title: "High quality, scalable, and blazing-fast e-commerce experiences",
-    description: "Complete WooCommerce migration with custom payment integrations, resulting in 47% conversion increase and 3x performance.",
-    image: caseStudyEcommercePerson,
-    gradient: "from-purple-500/60 via-pink-500/40 to-orange-400/50",
-  },
-  {
-    id: 2,
-    category: "SaaS Analytics Dashboard",
-    title: "10K+ daily users served with real-time insights and analytics",
-    description: "Built a real-time analytics platform with React and Node.js, achieving 99.9% uptime for data-driven decisions.",
-    image: caseStudySaasPerson,
-    gradient: "from-cyan-500/60 via-teal-400/40 to-emerald-400/50",
-  },
-];
+import content from "@/assets/content.json";
 
 const CaseStudies = () => {
+  const { caseStudies } = content;
+  const images = [caseStudyEcommercePerson, caseStudySaasPerson];
+
   return (
     <section id="case-studies" className="py-20 md:py-32 bg-background border-y border-border/50">
       <div className="container-section">
@@ -29,14 +14,14 @@ const CaseStudies = () => {
         <div className="grid md:grid-cols-2 gap-8 lg:gap-12">
           {caseStudies.map((study, index) => (
             <article
-              key={study.id}
+              key={index}
               className="group animate-fade-up"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               {/* Portrait Card */}
               <div className="relative aspect-[3/4] rounded-3xl overflow-hidden mb-6">
                 <img
-                  src={study.image}
+                  src={images[index]}
                   alt={study.title}
                   className="w-full h-full object-cover"
                 />
@@ -65,8 +50,11 @@ const CaseStudies = () => {
                 <Button
                   variant="outline"
                   className="block w-full gap-2 rounded-full px-8 h-12 text-base"
+                  asChild
                 >
-                  View More
+                  <a href={study.link} target="_blank" rel="noopener noreferrer">
+                    View More
+                  </a>
                 </Button>
               </div>
             </article>

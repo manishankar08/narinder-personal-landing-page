@@ -6,6 +6,7 @@ import Services from "@/components/landing/Services";
 import CaseStudies from "@/components/landing/CaseStudies";
 import Testimonials from "@/components/landing/Testimonials";
 import Community from "@/components/landing/Community";
+import CTA from "@/components/landing/CTA";
 import Footer from "@/components/landing/Footer";
 
 const Index = () => {
@@ -19,6 +20,7 @@ const Index = () => {
         <Services />
         <CaseStudies />
         <Testimonials />
+        <CTA />
         <Community />
       </main>
       <Footer />

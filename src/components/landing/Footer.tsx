@@ -1,7 +1,9 @@
 import { ArrowUpRight } from "lucide-react";
+import content from "@/assets/content.json";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
+  const { personalInfo, footer } = content;
 
   return (
     <footer className="py-12 md:py-16 border-t border-border/50">
@@ -11,11 +13,11 @@ const Footer = () => {
           <div className="md:col-span-2">
             <a href="/" className="inline-block mb-4">
               <span className="font-heading text-2xl text-foreground">
-                Narinder S.
+                {personalInfo.name}
               </span>
             </a>
             <p className="text-muted-foreground max-w-sm">
-              Full Stack & WordPress Expert delivering clean, semantic code for global clients.
+              {personalInfo.role} {personalInfo.tagline}
             </p>
           </div>
 
@@ -23,13 +25,13 @@ const Footer = () => {
           <div>
             <h4 className="font-medium mb-4">Quick Links</h4>
             <ul className="space-y-3">
-              {["Services", "About", "Testimonials", "Contact"].map((link) => (
-                <li key={link}>
+              {content.nav.map((link) => (
+                <li key={link.label}>
                   <a
-                    href={`#${link.toLowerCase()}`}
+                    href={link.href}
                     className="text-muted-foreground hover:text-foreground transition-colors"
                   >
-                    {link}
+                    {link.label}
                   </a>
                 </li>
               ))}
@@ -40,12 +42,7 @@ const Footer = () => {
           <div>
             <h4 className="font-medium mb-4">Connect</h4>
             <ul className="space-y-3">
-              {[
-                { name: "LinkedIn", url: "#" },
-                { name: "Upwork", url: "#" },
-                { name: "GitHub", url: "#" },
-                { name: "WordPress.org", url: "#" },
-              ].map((social) => (
+              {footer.social.map((social) => (
                 <li key={social.name}>
                   <a
                     href={social.url}
@@ -62,14 +59,13 @@ const Footer = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-border/50 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-muted-foreground">
-          <p>© {currentYear} Narinder S. All rights reserved.</p>
+          <p>© {currentYear} {personalInfo.name} {footer.copyright}</p>
           <div className="flex items-center gap-6">
-            <a href="#" className="hover:text-foreground transition-colors">
-              Privacy Policy
-            </a>
-            <a href="#" className="hover:text-foreground transition-colors">
-              Terms of Service
-            </a>
+            {footer.legal.map((item) => (
+              <a key={item.label} href={item.href} className="hover:text-foreground transition-colors">
+                {item.label}
+              </a>
+            ))}
           </div>
         </div>
       </div>

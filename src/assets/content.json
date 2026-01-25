@@ -1,0 +1,237 @@
+{
+    "personalInfo": {
+        "name": "Narinder S.",
+        "role": "Full Stack & WordPress Expert",
+        "experience": "9+ years",
+        "location": "Global",
+        "tagline": "Delivering clean, semantic code",
+        "hireMeLink": "https://www.upwork.com/freelancers/~01bf1144c990d316f5/"
+    },
+    "nav": [
+        {
+            "label": "About",
+            "href": "#about"
+        },
+        {
+            "label": "Services",
+            "href": "#services"
+        },
+        {
+            "label": "Testimonials",
+            "href": "#testimonials"
+        },
+        {
+            "label": "Contact",
+            "href": "#contact"
+        }
+    ],
+    "hero": {
+        "badge": "Top-Rated on Upwork • 100% Job Success",
+        "headlinePrefix": "Top-Rated Full Stack & WordPress Expert for",
+        "headlineItalic": "Complex Web Solutions",
+        "subheading": "9+ years of experience delivering clean, semantic code and 100% job success for global clients.",
+        "primaryCTA": "Start Your Project",
+        "primaryCTALink": "https://www.upwork.com/freelancers/~01bf1144c990d316f5/",
+        "secondaryCTA": "View My Work",
+        "secondaryCTALink": "#case-studies"
+    },
+    "about": {
+        "badge": "About Me",
+        "headlinePrefix": "I Turn Complex Problems Into",
+        "headlineItalic": "Elegant",
+        "headlineSuffix": "Solutions",
+        "description": "I deliver the best solution to your specific problem. Whether it's custom PHP/WordPress development, third-party API integrations, or building modern stacks.",
+        "features": [
+            {
+                "title": "Build Reliable Systems",
+                "description": "9+ years building production applications for enterprise clients across 15+ countries."
+            },
+            {
+                "title": "Clean Code Philosophy",
+                "description": "Every line written with maintainability and scalability in mind, following industry best practices."
+            },
+            {
+                "title": "Performance & Scale",
+                "description": "Optimized solutions using modern stacks like React, Next.js, and Node.js for global reach."
+            }
+        ],
+        "mockup": {
+            "title": "Project Workspace",
+            "subtitle": "System Workspace",
+            "mainRole": "Solution Architect",
+            "mainDescription": "Mapping complex requirements into scalable technical architectures.",
+            "badges": [
+                "Fast API",
+                "Clean UI"
+            ],
+            "bottomBadge": "Active Development"
+        },
+        "ctas": {
+            "primary": "How it Works",
+            "primaryLink": "https://upwork.com",
+            "secondary": "View My Projects",
+            "secondaryLink": "#case-studies"
+        }
+    },
+    "services": {
+        "badge": "Core Services",
+        "headline": "What I Can Build",
+        "headlineItalic": "For You",
+        "description": "Comprehensive solutions tailored to your needs, from simple WordPress sites to complex enterprise applications.",
+        "items": [
+            {
+                "number": "01",
+                "title": "Custom WordPress Development",
+                "description": "From Gutenberg and Elementor to complex WooCommerce setups and ACF migrations. Full customization for your unique needs.",
+                "tags": [
+                    "WordPress",
+                    "WooCommerce",
+                    "Elementor",
+                    "ACF"
+                ],
+                "colors": {
+                    "gradient": "from-[#FF9E6F]/20 via-[#FFCAB0]/10 to-background",
+                    "border": "from-[#FF9E6F]/40 to-[#FF9E6F]/10"
+                }
+            },
+            {
+                "number": "02",
+                "title": "Full-Stack Engineering",
+                "description": "Expertise in PHP, Laravel, React, Next.js, and Node.js for scalable web applications that grow with your business.",
+                "tags": [
+                    "React",
+                    "Node.js",
+                    "PHP",
+                    "Laravel"
+                ],
+                "colors": {
+                    "gradient": "from-[#B993D6]/20 via-[#DBC6EB]/10 to-background",
+                    "border": "from-[#B993D6]/40 to-[#B993D6]/10"
+                }
+            },
+            {
+                "number": "03",
+                "title": "API & System Integration",
+                "description": "Specialising in REST APIs, payment gateways, and custom plugin development. Connect any system seamlessly.",
+                "tags": [
+                    "REST API",
+                    "Stripe",
+                    "PayPal",
+                    "Webhooks"
+                ],
+                "colors": {
+                    "gradient": "from-[#8ECAE6]/20 via-[#BEE9E8]/10 to-background",
+                    "border": "from-[#8ECAE6]/40 to-[#8ECAE6]/10"
+                }
+            }
+        ]
+    },
+    "stats": {
+        "badge": "Proven Track Record",
+        "headline": "Delivering Excellence with Every Project",
+        "items": [
+            {
+                "value": "100",
+                "suffix": "%",
+                "label": "Job success score on Upwork with consistent 5-star reviews"
+            },
+            {
+                "value": "84",
+                "suffix": "+",
+                "label": "Projects delivered on time with exceptional quality standards"
+            },
+            {
+                "value": "9",
+                "suffix": "+",
+                "label": "Years of professional experience building for the web"
+            }
+        ]
+    },
+    "caseStudies": [
+        {
+            "category": "E-Commerce Platform Rebuild",
+            "title": "High quality, scalable, and blazing-fast e-commerce experiences",
+            "description": "Complete WooCommerce migration with custom payment integrations, resulting in 47% conversion increase and 3x performance.",
+            "link": "https://www.medium.com/"
+        },
+        {
+            "category": "SaaS Analytics Dashboard",
+            "title": "10K+ daily users served with real-time insights and analytics",
+            "description": "Built a real-time analytics platform with React and Node.js, achieving 99.9% uptime for data-driven decisions.",
+            "link": "https://www.medium.com/"
+        }
+    ],
+    "testimonials": {
+        "badge": "Testimonials",
+        "headline": "What Clients Say",
+        "subheading": "About My Work",
+        "items": [
+            {
+                "quote": "Narinder has done a great job... he is really reliable and involved. Communication was efficient and work was successfully done.",
+                "author": "Client",
+                "role": "WordPress Project",
+                "avatar": "👨‍💼"
+            },
+            {
+                "quote": "I recommend Narinder to anyone in need of help with anything related to WordPress, WooCommerce, or PHP.",
+                "author": "Client",
+                "role": "WooCommerce Integration",
+                "avatar": "👩‍💻"
+            },
+            {
+                "quote": "Narinder solved my problem great! Quick turnaround and excellent communication throughout the project.",
+                "author": "Client",
+                "role": "Custom Development",
+                "avatar": "👨‍🎨"
+            }
+        ]
+    },
+    "community": {
+        "badge": "Community Contribution",
+        "headline": "Giving Back to the Community",
+        "description": "Developer of the 'Country & Phone Field Contact Form 7' plugin on WordPress.org, helping thousands of users improve their lead generation.",
+        "cta": "View on WordPress.org",
+        "link": "https://wordpress.org/plugins/country-phone-field-contact-form-7/"
+    },
+    "cta": {
+        "headline": "Ready to build something",
+        "headlineItalic": "exceptional?",
+        "description": "Available for contract-to-hire or as-needed project support. Let's discuss your next project.",
+        "primaryCTA": "Hire Narinder S.",
+        "primaryCTALink": "https://www.upwork.com/freelancers/~01bf1144c990d316f5/",
+        "secondaryCTA": "Schedule a Call",
+        "secondaryCTALink": "https://www.upwork.com/freelancers/~01bf1144c990d316f5/",
+        "availability": "Currently accepting new projects"
+    },
+    "footer": {
+        "social": [
+            {
+                "name": "LinkedIn",
+                "url": "https://www.linkedin.com/in/narinderbhistsingh"
+            },
+            {
+                "name": "Upwork",
+                "url": "https://www.upwork.com/freelancers/~01bf1144c990d316f5/"
+            },
+            {
+                "name": "GitHub",
+                "url": "https://github.com/narinderbisht"
+            },
+            {
+                "name": "WordPress.org",
+                "url": "https://profiles.wordpress.org/narinderbisht/"
+            }
+        ],
+        "copyright": "All rights reserved.",
+        "legal": [
+            {
+                "label": "Privacy Policy",
+                "href": "/"
+            },
+            {
+                "label": "Terms of Service",
+                "href": "/"
+            }
+        ]
+    }
+}

@@ -1,33 +1,9 @@
 import { ArrowUpRight } from "lucide-react";
-
-const services = [
-  {
-    number: "01",
-    title: "Custom WordPress Development",
-    description: "From Gutenberg and Elementor to complex WooCommerce setups and ACF migrations. Full customization for your unique needs.",
-    tags: ["WordPress", "WooCommerce", "Elementor", "ACF"],
-    gradient: "from-[#FF9E6F]/20 via-[#FFCAB0]/10 to-background",
-    borderGradient: "from-[#FF9E6F]/40 to-[#FF9E6F]/10",
-  },
-  {
-    number: "02",
-    title: "Full-Stack Engineering",
-    description: "Expertise in PHP, Laravel, React, Next.js, and Node.js for scalable web applications that grow with your business.",
-    tags: ["React", "Node.js", "PHP", "Laravel"],
-    gradient: "from-[#B993D6]/20 via-[#DBC6EB]/10 to-background",
-    borderGradient: "from-[#B993D6]/40 to-[#B993D6]/10",
-  },
-  {
-    number: "03",
-    title: "API & System Integration",
-    description: "Specialising in REST APIs, payment gateways, and custom plugin development. Connect any system seamlessly.",
-    tags: ["REST API", "Stripe", "PayPal", "Webhooks"],
-    gradient: "from-[#8ECAE6]/20 via-[#BEE9E8]/10 to-background",
-    borderGradient: "from-[#8ECAE6]/40 to-[#8ECAE6]/10",
-  },
-];
+import content from "@/assets/content.json";
 
 const Services = () => {
+  const { services } = content;
+
   return (
     <section id="services" className="py-20 md:py-32 bg-background text-foreground">
       <div className="container-section">
@@ -35,24 +11,24 @@ const Services = () => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16">
           <div>
             <div className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 bg-accent text-foreground text-sm font-medium rounded-full animate-fade-up">
-              Core Services
+              {services.badge}
             </div>
             <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl leading-tight">
-              What I Can Build<br />
-              <span className="italic">For You</span>
+              {services.headline}<br />
+              <span className="italic">{services.headlineItalic}</span>
             </h2>
           </div>
           <p className="md:max-w-md text-muted-foreground">
-            Comprehensive solutions tailored to your needs, from simple WordPress sites to complex enterprise applications.
+            {services.description}
           </p>
         </div>
 
         {/* Services Grid */}
         <div className="grid md:grid-cols-3 gap-6">
-          {services.map((service, index) => (
+          {services.items.map((service, index) => (
             <div
               key={service.number}
-              className={`group p-8 rounded-2xl bg-gradient-to-br ${service.gradient} card-elevated border border-transparent bg-clip-padding relative hover:scale-[1.02] transition-all duration-300 cursor-pointer overflow-hidden aspect-[3/4] flex flex-col justify-between`}
+              className={`group p-8 rounded-2xl bg-gradient-to-br ${service.colors.gradient} card-elevated border border-transparent bg-clip-padding relative hover:scale-[1.02] transition-all duration-300 cursor-pointer overflow-hidden aspect-[3/4] flex flex-col justify-between`}
             >
               <div
                 className={`absolute inset-0 rounded-2xl bg-gradient-to-br [mask-image:linear-gradient(white,white)] [-webkit-mask-image:linear-gradient(white,white)] [mask-clip:padding-box] [-webkit-mask-clip:padding-box] pointer-events-none opacity-50`}
